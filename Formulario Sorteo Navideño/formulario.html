@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🎁 Sorteo navideño</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+ 
+</head>
+<body>
+<div id="container">
+</div>
+
+<form id="miFormulario">
+    
+    <fieldset class="promo-sorteo">
+        <legend>🎁 Sorteo Navideño</legend>
+        <p>¡Participa por la posibilidad de ganar un juguete especial para tu niño o niña en nuestro gran sorteo navideño!</p>
+    </fieldset>
+
+    <fieldset>
+        <legend>Contacto</legend>
+        
+        <div class="form-control">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" placeholder="Escriba su nombre completo" required>
+        </div>
+        
+        <div class="form-control">
+            <label for="email">Email:</label>
+            <input type="text" id="email" placeholder="nombre@email.com" required>
+        </div>
+        
+        <div class="form-control">
+            <label for="telefono">Número de Teléfono:</label>
+            <input type="tel" id="telefono" maxlength="11" placeholder="0412 123 4567" required>
+        </div>
+        
+        <div class="form-control">
+            <label for="cantidadNinos">Cantidad de Niños:</label>
+            <input type="text" id="cantidadNinos" placeholder="Indique cuántos niños tiene" required>
+        </div>
+
+        <div class="form-control">
+            <label>Género (opcional):</label>
+            <div class="radio-group">
+                <input type="radio" id="genero_m" name="genero" value="M">
+                <label for="genero_m">Masculino</label>
+                
+                <input type="radio" id="genero_f" name="genero" value="F">
+                <label for="genero_f">Femenino</label>
+                
+                <input type="radio" id="genero_otro" name="genero" value="O">
+                <label for="genero_otro">Otro</label>
+            </div>
+        </div>
+        
+        <div class="form-control">
+            <label for="descripcion">Descripción (Mensaje):</label>
+            <textarea id="descripcion" maxlength="500" placeholder="¿Qué juguete sería el ideal para su/s niñ@/s?" required></textarea>
+            <div id="contador-container">
+                <span id="contadorCaracteres">0 / 500</span>
+            </div>
+        </div>
+
+        <input type="button" value="Enviar" onclick="procesarPedido()" class="full-width-button">
+
+    </fieldset>
+</form>
+
+
+<script src="js/scripts.js"></script> 
+</body>
+</html>
